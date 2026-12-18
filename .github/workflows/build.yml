@@ -1,0 +1,15 @@
+name: build
+
+on:
+  pull_request:
+    branches: [dev, main]
+  push:
+    branches: [dev, main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Biên dịch (g++ -std=c++17)
+        run: g++ -std=c++17 -Wall -Wextra -Iinclude src/*.cpp -o baixe

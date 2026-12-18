@@ -1,0 +1,22 @@
+# Tệp biên dịch
+*.o
+*.obj
+*.exe
+*.out
+baixe
+bin/
+build/
+
+# Dev-C++ (giữ lại tệp .dev của dự án, bỏ tệp bố cục cá nhân)
+*.layout
+
+# IDE
+.vscode/
+.idea/
+
+# Hệ điều hành
+Thumbs.db
+.DS_Store
+
+# Tệp tạm của Word
+~$*
