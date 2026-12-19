@@ -7,7 +7,7 @@ Nhóm 8 – Giảng viên hướng dẫn: Trần Tuấn Vinh.
 
 | Họ và tên | Mã SV | Vai trò |
 |---|---|---|
-| Trần Trung Hiếu | 257140210038 | Nhóm trưởng (kiến trúc, GitHub, `BaiXe`, `ChoDo`) |
+| Trần Trung Hiếu | 257140210038 | (kiến trúc, GitHub, `BaiXe`, `ChoDo`) |
 | Bùi Tuấn Tài | 257140210126 | Cây phương tiện, `PhuongTienFactory` |
 | Bùi Kim Huệ | 257140210040 | `ThoiGian`, cây vé, `BangGia` (Strategy) |
 | Quách Trà My | 257140210076 | `InputHelper`, menu `main.cpp` |
