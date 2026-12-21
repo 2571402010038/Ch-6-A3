@@ -35,5 +35,5 @@ Lưu ý: một số commit đầu tiên ghi tên tài khoản (`2571402010038`, 
 
 Tỷ lệ này cần được cả nhóm thống nhất trước khi nộp. Nếu có thay đổi, sửa bảng ở mục 1 và ghi lý do bên dưới.
 
-- Ngày thống nhất: [điền]
-- Ý kiến thành viên: [điền]
+- Ngày thống nhất: 21/12/2026
+- Ý kiến thành viên: Cả nhóm đồng ý với tỷ lệ trên.
